@@ -1,0 +1,8 @@
+<svg width="800" height="800" viewBox="0 0 800 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M700 233.333V566.667C700 666.667 650 733.333 533.333 733.333H266.667C150 733.333 100 666.667 100 566.667V233.333C100 133.333 150 66.6667 266.667 66.6667H533.333C650 66.6667 700 133.333 700 233.333Z" stroke="currentColor" stroke-width="50" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M541.667 366.667H258.333C226.333 366.667 200 340.333 200 308.333V225C200 193 226.333 166.667 258.333 166.667H541.667C573.667 166.667 600 193 600 225V308.333C600 340.333 573.667 366.667 541.667 366.667Z" stroke="currentColor" stroke-width="50" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M343.334 509.333L266.667 586" stroke="currentColor" stroke-width="50" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M267.668 510.337L344.334 587" stroke="currentColor" stroke-width="50" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M549.667 511.003H550.333" stroke="currentColor" stroke-width="66.6667" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M483 583.333V582.667" stroke="currentColor" stroke-width="66.6667" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

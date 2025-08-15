@@ -1,0 +1,67 @@
+.ScoreBarItem--container {
+    width: 100%;
+    background: rgba(256, 256, 256, 0.2);
+    border: 1px solid rgba(256, 256, 256, 0.4);
+    border-radius: 50px;
+    padding: 12px;
+    position: relative;
+}
+
+.ScoreBarItem--content {
+    width: calc(100% - 50px);
+    text-align: center;
+}
+
+.ScoreBarItem--content-left {
+    margin-left: auto;
+}
+
+.ScoreBarItem--content-right {
+    margin-right: auto;
+}
+
+.ScoreBarItem--circle {
+    top: -7.5px;
+    position: absolute;
+    width: 60px;
+    height: 60px;
+    border-radius: 300px;
+    background: #dddddd;
+    border: 1px solid #ffffff33;
+}
+
+.ScoreBarItem--circle-left {
+    left: -1px;
+}
+
+.ScoreBarItem--circle-right {
+    right: -1px;
+}
+
+.ScoreBarItem--circle img {
+    width: 100%;
+    height: 100%;
+}
+
+.ScoreBarItem--content-text {
+    width: max-content;
+    max-width: 100%;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0 auto;
+}
+
+.ScoreBarItem--content-text p {
+    font-size: 15px;
+    font-weight: 600;
+
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.ScoreBarItem--content-text .Icon16Chevron path {
+    fill: #00000080;
+}

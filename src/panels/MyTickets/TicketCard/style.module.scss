@@ -1,0 +1,37 @@
+.right-panel::before {
+    content: '';
+    position: absolute;
+    pointer-events: none;
+    width: 2px;
+    height: calc(100% - 20px);
+    top: 10px;
+    background-image: linear-gradient(black 33%, rgba(255, 255, 255, 0) 0%);
+    background-position: right;
+    background-size: 0.5px 8px;
+    background-repeat: repeat-y;
+}
+
+.win-bg {
+    background: linear-gradient(
+        270deg,
+        rgba(210, 172, 54, 0.3) 0%,
+        rgba(251, 228, 88, 0.3) 53%,
+        rgba(199, 157, 45, 0.3) 66.5%,
+        rgba(230, 200, 71, 0.3) 89%,
+        rgba(168, 115, 19, 0.3) 100%
+    );
+}
+.lost-bg {
+    background: #aaaaaa !important;
+}
+
+.win-ticket {
+    background: linear-gradient(
+        270.37deg,
+        #d2ac36 46.93%,
+        #fbe458 74.64%,
+        #c79d2d 81.7%,
+        #e6c847 93.47%,
+        #a87313 99.22%
+    );
+}

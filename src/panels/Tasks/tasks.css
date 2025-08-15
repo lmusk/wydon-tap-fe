@@ -1,0 +1,8 @@
+.tap {
+    @apply border-b border-[#ffffff] border-solid w-[33.33%] text-center py-2 text-sm;
+}
+
+.tap-active {
+    @apply bg-[#ffffff66] border rounded-t font-bold;
+    border-bottom: none;
+}

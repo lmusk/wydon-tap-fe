@@ -1,0 +1,31 @@
+export type IFlashItem = {
+    flash_id: string;
+    title: string;
+    descr: string;
+    imgs: string;
+    winmov: string;
+    ticknum: number;
+    buylimit: number;
+    estprice: number;
+    type: string;
+    draw_param: number;
+    flash_color: string;
+    winner_num: number;
+    winner_prize: string;
+    winner_tickets: string;
+    paymethod: null;
+    startdate: number;
+    enddate: number;
+    openstatus: 'open' | 'end' | 'close';
+    username: string;
+    unsold: number;
+    sold: number;
+    available: number;
+};
+export type ICheckOut = {
+    amount: number;
+    tx: string;
+    type: string;
+    time: number;
+    count:number;
+};

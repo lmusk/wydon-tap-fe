@@ -1,0 +1,19 @@
+{
+    "name": "WYDON",
+    "url": "https://miniapp.wydon.io",
+    "iconUrl": "https://wydon.fra1.cdn.digitaloceanspaces.com/wydon/logo-wydon-yt.png",
+    "description": "WyDon Wallet connection",
+    "shortDescription": "WyDon Wallet",
+    "themeColor": "#ffffff",
+    "backgroundColor": "#000000",
+    "categories": ["wydon", "telegram", "miniapp"],
+    "supportEmail": "support@example.com",
+    "version": "1.0.0",
+    "manifestId": "wydon",
+    "wallets": [
+        {
+            "name": "Tonkeeper",
+            "type": "extension"
+        }
+    ]
+}

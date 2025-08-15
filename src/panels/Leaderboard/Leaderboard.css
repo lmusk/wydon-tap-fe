@@ -1,0 +1,310 @@
+.Leaderboard--list {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.Leaderboard--list-item {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    padding: 4px;
+}
+
+.Leaderboard--split {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.Leaderboard-title {
+    text-align: center;
+    font-size: 24px;
+}
+
+.Leaderboard-title p {
+    font-size: 17px;
+    font-weight: 300;
+    margin-top: 16px;
+    color: #252626;
+}
+
+.Podium-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-top: 16px;
+    height: 147px;
+    width: 100%;
+    justify-content: center;
+    position: relative;
+}
+
+.Podium-second {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 27%;
+    height: 55%;
+    background-color: #e3e0d4;
+    border-top-left-radius: 15px;
+    position: relative;
+}
+
+.Podium-second-logo {
+    background-color: #bcc7e8;
+    border-radius: 100px;
+    border: 2px solid #7b8fd0;
+    height: 50px;
+    width: 50px;
+    position: absolute;
+    top: -25px;
+    align-self: center;
+    justify-content: center;
+    padding: 5px;
+    box-shadow: 0px 0px 15px 0px #8297d5;
+}
+
+.Podium-second-position p {
+    color: #7b8fd0;
+    font-weight: 900;
+    font-size: 14px;
+}
+
+.Podium-second-username p {
+    color: #7b8fd0;
+    font-weight: 600;
+    font-size: 13px;
+}
+
+.Podium-second-value p {
+    font-weight: 300;
+    font-size: 8px;
+}
+
+.Podium-first {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 27%;
+    height: 75%;
+    background-color: #eee4c0;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    position: relative;
+}
+
+.Podium-first-logo {
+    background-color: #e6c652;
+    border-radius: 100px;
+    border: 2px solid #b9972a;
+    height: 65px;
+    width: 65px;
+    position: absolute;
+    top: -32px;
+    align-self: center;
+    justify-content: center;
+    padding: 5px;
+    box-shadow: 0px 0px 15px 0px #ffc300;
+}
+
+.Podium-first-position p {
+    color: #b9972a;
+    font-weight: 900;
+    font-size: 20px;
+}
+
+.Podium-first-username p {
+    color: #b9972a;
+    font-weight: 600;
+    font-size: 13px;
+}
+
+.Podium-first-value p {
+    font-weight: 300;
+    font-size: 8px;
+}
+
+.Podium-third {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 27%;
+    height: 55%;
+    border-top-right-radius: 15px;
+    background-color: #e3e0d4;
+    position: relative;
+}
+
+.Podium-third-logo {
+    background-color: #d3b8a6;
+    border-radius: 100px;
+    border: 2px solid #cb753a;
+    height: 50px;
+    width: 50px;
+    position: absolute;
+    top: -25px;
+    align-self: center;
+    justify-content: center;
+    padding: 5px;
+    box-shadow: 0px 0px 15px 0px #da9464;
+}
+
+.Podium-third-position p {
+    color: #cb753a;
+    font-weight: 900;
+    font-size: 14px;
+}
+
+.Podium-third-username p {
+    color: #cb753a;
+    font-weight: 600;
+    font-size: 13px;
+}
+
+.Podium-third-value p {
+    font-weight: 300;
+    font-size: 8px;
+}
+
+/* PODIUM FRIENDS */
+.Podium-friends-second {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 27%;
+    height: 60%;
+    background-color: #e3e0d4;
+    border-top-left-radius: 15px;
+    position: relative;
+}
+
+.Podium-friends-second-logo {
+    background-color: #bcc7e8;
+    border-radius: 100px;
+    border: 2px solid #7b8fd0;
+    height: 50px;
+    width: 50px;
+    position: absolute;
+    top: -25px;
+    align-self: center;
+    justify-content: center;
+    padding: 5px;
+    box-shadow: 0px 0px 15px 0px #8297d5;
+}
+
+.Podium-friends-second-position p {
+    color: #7b8fd0;
+    font-weight: 900;
+    font-size: 14px;
+}
+
+.Podium-friends-second-username p {
+    color: #7b8fd0;
+    font-weight: 600;
+    font-size: 13px;
+}
+
+.Podium-friends-second-value p {
+    font-weight: 300;
+    font-size: 8px;
+}
+
+.Podium-friends-first {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 27%;
+    height: 75%;
+    background-color: #eee4c0;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    position: relative;
+}
+
+.Podium-friends-first-logo {
+    background-color: #e6c652;
+    border-radius: 100px;
+    border: 2px solid #b9972a;
+    height: 65px;
+    width: 65px;
+    position: absolute;
+    top: -32px;
+    align-self: center;
+    justify-content: center;
+    padding: 5px;
+    box-shadow: 0px 0px 15px 0px #ffc300;
+}
+
+.Podium-friends-first-position p {
+    color: #b9972a;
+    font-weight: 900;
+    font-size: 20px;
+}
+
+.Podium-friends-first-username p {
+    color: #b9972a;
+    font-weight: 600;
+    font-size: 13px;
+}
+
+.Podium-friends-first-value p {
+    font-weight: 300;
+    font-size: 8px;
+}
+
+.Podium-friends-third {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 27%;
+    height: 60%;
+    border-top-right-radius: 15px;
+    background-color: #e3e0d4;
+    position: relative;
+}
+
+.Podium-friends-third-logo {
+    background-color: #d3b8a6;
+    border-radius: 100px;
+    border: 2px solid #cb753a;
+    height: 50px;
+    width: 50px;
+    position: absolute;
+    top: -25px;
+    align-self: center;
+    justify-content: center;
+    padding: 5px;
+    box-shadow: 0px 0px 15px 0px #da9464;
+}
+
+.Podium-friends-third-position p {
+    color: #cb753a;
+    font-weight: 900;
+    font-size: 14px;
+}
+
+.Podium-friends-third-username p {
+    color: #cb753a;
+    font-weight: 600;
+    font-size: 13px;
+}
+
+.Podium-friends-third-value p {
+    font-weight: 300;
+    font-size: 8px;
+}
+
+.Leaderboard-show-more {
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}

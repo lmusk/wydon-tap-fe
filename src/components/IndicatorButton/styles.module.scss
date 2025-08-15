@@ -1,0 +1,81 @@
+@use 'variables';
+
+.indicator-button {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    background-color: rgba($color: #ffffff, $alpha: 0.2);
+    border: 1px solid rgba($color: #ffffff, $alpha: 1);
+    max-width: 140px;
+    border-radius: 50px;
+    padding: 4px;
+    cursor: pointer;
+    height: 45px;
+    transition: all 0.3s ease;
+    position: relative;
+    flex: 1;
+
+    &:hover {
+        background-color: #f0f0f0;
+    }
+
+    &--small {
+        height: 35px;
+        max-width: 120px;
+    }
+
+    &__icon {
+        width: variables.$icon-size;
+        height: variables.$icon-size;
+        position: absolute;
+        top: 50%;
+
+        img {
+            width: 100%;
+            height: 100%;
+        }
+
+        &--left {
+            left: 0;
+            transform: translate(-50%, -50%);
+        }
+
+        &--right {
+            right: 0;
+            transform: translate(+50%, -50%);
+        }
+
+        &--small {
+            width: variables.$icon-size-small;
+            height: variables.$icon-size-small;
+        }
+    }
+
+    &__label {
+        font-size: 16px;
+        font-weight: 600;
+        text-align: center;
+        width: 100%;
+
+        &--small {
+            font-size: 12px;
+            font-weight: 500;
+        }
+
+        &--left {
+            margin-left: calc(variables.$icon-size / 2 - 4px);
+
+            &-small {
+                margin-left: calc(variables.$icon-size-small / 2 - 4px);
+            }
+        }
+
+        &--right {
+            margin-right: calc(variables.$icon-size / 2 - 4px);
+
+            &-small {
+                margin-right: calc(variables.$icon-size-small / 2 - 4px);
+            }
+        }
+    }
+}

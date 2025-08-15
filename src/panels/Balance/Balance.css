@@ -1,0 +1,36 @@
+.Balance--watch-image {
+    width: 100%;
+    margin: 0 auto;
+    position: absolute;
+    top: 38%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.Balance--bottom-panel {
+    width: 100%;
+    background: linear-gradient(126.17deg, rgba(183, 183, 183, 0.6) 8.15%, rgba(251, 251, 251, 0.29) 83.63%);
+    background-blend-mode: darken;
+    border-top: 1px solid #ffffff2e;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    padding: 75px 0;
+    backdrop-filter: blur(7px);
+}
+
+.Balance--bottom-panel--content {
+    width: 100%;
+    padding: 53px 24px;
+    background: #f6eed1cc;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.Balance--bottom-panel--content h1 {
+    font-size: 25px;
+}
+
+.Balance--bottom-panel--content img {
+    width: 35px;
+    margin: 5px auto 0 auto;
+}

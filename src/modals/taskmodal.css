@@ -1,0 +1,9 @@
+.modal-close>button {
+
+    display: none;
+}
+
+.modal-close{
+    @apply relative h-full flex justify-end ;
+    background-color: transparent!important;
+}

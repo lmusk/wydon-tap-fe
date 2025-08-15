@@ -1,0 +1,37 @@
+.Boosts--card--content {
+}
+
+.Boosts--card--content p {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.Boosts--card--content .EmojiRectangle {
+    margin: 0 auto;
+}
+
+.Boosts--card-footer {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    width: max-content;
+    margin: 0 auto;
+}
+
+.Boosts--card-footer--level {
+    color: #25262680;
+    font-size: 12px !important;
+    font-weight: 500;
+}
+
+.Boosts--card-name--inactive {
+    color: #25262680;
+    font-weight: 500;
+}
+
+.Boosts--card-footer--coming-soon {
+    color: #25262680;
+    /* font-size: 12px !important; */
+    font-weight: 500;
+    padding: 4px;
+}

@@ -1,0 +1,19 @@
+.MyBoosts--container {
+    width: 100%;
+    padding: 30px 50px;
+    border-radius: 24px;
+    background: #ffffff66;
+    border: 1px solid #ffffff;
+}
+
+.MyBoosts--info {
+    display: flex;
+    justify-content: space-between;
+}
+
+.MyBoosts--total--description {
+    font-size: 11px;
+    font-weight: 500;
+    color: #25262680;
+    text-align: center;
+}

@@ -1,0 +1,12 @@
+.EmojiRectangle--container {
+    background: rgba(256, 256, 256, 0.7);
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+}
+
+.EmojiRectangle--container img {
+    width: 63.4%;
+    height: 63.4%;
+    margin: 0 auto;
+}

@@ -1,0 +1,34 @@
+{
+    "compilerOptions": {
+        "target": "ESNext",
+        "lib": ["dom", "dom.iterable", "esnext"],
+        "allowJs": false,
+        "skipLibCheck": true,
+        "esModuleInterop": true,
+        "allowSyntheticDefaultImports": true,
+        "strict": true,
+        "forceConsistentCasingInFileNames": true,
+        "module": "esnext",
+        "moduleResolution": "node",
+        "resolveJsonModule": true,
+        "isolatedModules": true,
+        "noEmit": true,
+        "noFallthroughCasesInSwitch": true,
+        "jsx": "react-jsx",
+        "types": ["vite/client", "vite-plugin-svgr/client", "telegram-web-app"],
+        "typeRoots": ["./node_modules/@types", "./src"],
+        "baseUrl": ".",
+        "paths": {
+            "@/*": ["src/*"],
+            "@components/*": ["src/components/*"],
+            "@assets/*": ["src/assets/*"],
+            "@utils/*": ["src/utils/*"],
+            "@panels/*": ["src/panels/*"],
+            "@store/*": ["src/store/*"],
+            "@telegram/*": ["src/telegram/*"],
+            "@hooks/*": ["src/hooks/*"],
+            "@types/*": ["src/types/*"]
+        }
+    },
+    "include": ["src"]
+}

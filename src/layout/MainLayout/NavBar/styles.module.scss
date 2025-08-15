@@ -1,0 +1,20 @@
+@use '@/styles/_variables.scss' as variables;
+@use '@/styles/_mixins.scss' as mixins;
+
+.container {
+    position: fixed;
+    bottom: variables.$standard-layout-x-padding;
+    left: variables.$standard-layout-x-padding;
+    right: variables.$standard-layout-x-padding;
+    width: calc(100% - 2 * variables.$standard-layout-x-padding);
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 1);
+    z-index: 50;
+}
+
+.content {
+    position: relative;
+    height: variables.$tab-bar-height;
+    width: 100%;
+    padding: 10px;
+}

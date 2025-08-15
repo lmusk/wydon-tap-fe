@@ -1,0 +1,102 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+    .glass-effect {
+        background: rgba(255, 255, 255, 0.5);
+        box-shadow: 0 5px 30px rgba(0, 0, 0, 0.1);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+    }
+
+    .flex-center {
+        @apply flex items-center justify-center;
+    }
+
+    .text-gradient {
+        @apply bg-clip-text text-transparent bg-gradient-to-r;
+    }
+}
+
+* {
+    --font-name: 'Montserrat';
+    font-style: normal;
+    font-family: var(--font-name), sans-serif !important;
+    --foreground_color: rgba(256, 256, 256, 0.4);
+    --white_color: #252626;
+    --blue_color: #252626;
+    --yellow_color: var(--blue_color);
+    --gray_light_color: #25262680;
+    --gray_color: #2c2c2b;
+    --red_color: #ff2b4d;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    -webkit-user-select: none;
+    user-select: none;
+    line-height: normal;
+    margin: 0;
+    scroll-behavior: smooth !important;
+    -webkit-overflow-scrolling: touch !important;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+p,
+span {
+    margin: 0;
+    color: #252626;
+}
+
+a {
+    text-decoration: none;
+}
+
+h1 {
+    font-size: 30px;
+    font-weight: 600;
+}
+
+h3 {
+    font-size: 20px;
+    font-weight: 500;
+}
+
+button {
+    border: none;
+}
+
+.text-14-medium {
+    font-weight: 400;
+    font-size: 14px;
+}
+
+.text-16-medium {
+    font-weight: 400;
+    font-size: 16px;
+}
+
+.text-gray {
+    color: var(--gray_light_color);
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+}
+input[type='number'] {
+    -moz-appearance: textfield;
+}
+
+.main-bg {
+    background-image: url('/images/bg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}

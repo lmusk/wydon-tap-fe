@@ -1,0 +1,8 @@
+@use '@/styles/_variables.scss' as variables;
+
+.container {
+    position: relative !important;
+    // background: variables.$background-color;
+    height: 100vh !important;
+    overflow: hidden !important;
+}

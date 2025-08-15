@@ -1,0 +1,21 @@
+.BoostInfoColumn--container {
+    width: max-content;
+    text-align: center;
+}
+
+.BoostInfoColumn--container img {
+    width: 45px;
+    height: 45px;
+    margin: 0 auto;
+}
+
+.BoostInfoColumn--container h3 {
+    font-weight: 500;
+    font-size: 16px;
+}
+
+.BoostInfoColumn--container p {
+    font-weight: 500;
+    font-size: 11px;
+    color: #25262680;
+}

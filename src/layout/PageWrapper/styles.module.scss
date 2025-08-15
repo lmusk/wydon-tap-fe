@@ -1,0 +1,39 @@
+@use '@/styles/_variables.scss' as variables;
+
+.page-wrapper {
+    width: 100%;
+    height: 100%;
+    padding-left: variables.$standard-layout-x-padding;
+    padding-right: variables.$standard-layout-x-padding;
+    padding-top: variables.$standard-layout-y-padding;
+    padding-bottom: calc(32px + variables.$tab-bar-height);
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+
+    &__top-content {
+        display: flex;
+        flex-direction: column;
+        justify-content: start;
+        align-items: center;
+        gap: 10px;
+        padding-bottom: 10px;
+        width: 100%;
+
+        &__title {
+            font-size: 34px;
+            font-weight: 400;
+        }
+
+        &__subtitle {
+            font-size: 12px;
+            font-weight: 500;
+            opacity: 0.5;
+        }
+    }
+
+    &--scrollable {
+        overflow-y: scroll;
+    }
+}

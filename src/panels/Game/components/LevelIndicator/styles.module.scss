@@ -1,0 +1,5 @@
+@use '@/components/IndicatorButton/_variables.scss' as variables;
+
+.level-indicator {
+    padding: 0 calc(variables.$icon-size / 2);
+}
